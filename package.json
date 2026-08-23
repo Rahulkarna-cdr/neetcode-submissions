@@ -1,0 +1,10 @@
+{
+  "name": "neetcode-submissions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NeetCode solutions synced from neetcode.io, with tests that verify each submission",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
